@@ -39,27 +39,31 @@
       <!--Modulo-5-Nosotros-Omar-->
 
       <section id="nosotros" class="nosotros">
-        <h2>Nuestra Pasión por el Café Artesanal</h2>
+        <div class="nosotros-tarjeta">
+          <h2>Nuestra Pasión por el Café Artesanal</h2>
 
-        <p>
-          Nuestra cafetería nació del amor por el buen café. Trabajamos con
-          granos de origen local, seleccionados con cuidado y tostados cada día
-          para que cada taza llegue con todo su aroma y frescura.
-        </p>
+          <p>
+            Nuestra cafetería nació del amor por el buen café. Trabajamos con
+            granos de origen local, seleccionados con cuidado y tostados cada
+            día para que cada taza llegue con todo su aroma y frescura.
+          </p>
 
-        <p>
-          Creemos en la hospitalidad de verdad: recibirte como en casa y
-          preparar cada bebida de forma artesanal, con dedicación y atención a
-          cada detalle.
-        </p>
+          <p>
+            Creemos en la hospitalidad de verdad: recibirte como en casa y
+            preparar cada bebida de forma artesanal, con dedicación y atención a
+            cada detalle.
+          </p>
 
-        <ul class="sellos">
-          <li class="sello">Grano 100% Seleccionado</li>
-          <li class="sello">Tostado Fresco Diario</li>
-          <li class="sello">Espacio Cálido &amp; Acogedor</li>
-        </ul>
+          <ul class="sellos">
+            <li class="sello">Grano 100% Seleccionado</li>
+            <li class="sello">Tostado Fresco Diario</li>
+            <li class="sello">Espacio Cálido &amp; Acogedor</li>
+          </ul>
 
-        <a class="boton-bebidas" href="#bebidas">Descubre nuestras bebidas ↓</a>
+          <a class="boton-bebidas" href="#bebidas"
+            >Descubre nuestras bebidas ↓</a
+          >
+        </div>
       </section>
 
       <!-- Modulo-2-Bebidas-Geordany-->
@@ -349,6 +353,7 @@
           <table>
             <thead>
               <tr>
+                <th class="col-foto">Foto</th>
                 <th class="col-producto">Producto</th>
                 <th class="col-descripcion">Descripción</th>
                 <th class="col-precio">Precio</th>
@@ -356,33 +361,87 @@
             </thead>
             <tbody>
               <tr>
-                <td>Sándwich de Pavo y Queso Gouda</td>
-                <td>
-                  Pechuga ahumada, queso fundido y aderezo en pan ciabatta
-                </td>
-                <td>RD$ 280</td>
-              </tr>
-              <tr>
-                <td>Croissant de Jamón Serrano</td>
-                <td>Hojaldre horneado con mantequilla y jamón curado</td>
-                <td>RD$ 220</td>
-              </tr>
-              <tr>
-                <td>Tostada de Aguacate y Masa Madre</td>
-                <td>
-                  Pan artesanal, aguacate fresco, semillas y aceite de oliva
-                </td>
-                <td>RD$ 195</td>
-              </tr>
-              <tr>
-                <td>Cheesecake de Frutos Rojos</td>
-                <td>Tarta de queso horneada con mermelada casera</td>
-                <td>RD$ 210</td>
-              </tr>
-              <tr>
-                <td>Bagel Tostado con Queso Crema</td>
-                <td>Semillas de sésamo con queso crema suave</td>
-                <td>RD$ 175</td>
+                <tbody>
+                  <tr>
+                    <td class="celda-foto">
+                      <img
+                        class="foto-menu"
+                        src="img/sandwich-pavo-gouda.jpg"
+                        alt="Sándwich de pavo y queso gouda en pan ciabatta"
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                      />
+                    </td>
+                    <td>Sándwich de Pavo y Queso Gouda</td>
+                    <td>
+                      Pechuga ahumada, queso fundido y aderezo en pan ciabatta
+                    </td>
+                    <td class="celda-precio">RD$ 280</td>
+                  </tr>
+                  <tr>
+                    <td class="celda-foto">
+                      <img
+                        class="foto-menu"
+                        src="img/croissant-jamon-serrano.jpg"
+                        alt="Croissant de jamón serrano"
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                      />
+                    </td>
+                    <td>Croissant de Jamón Serrano</td>
+                    <td>Hojaldre horneado con mantequilla y jamón curado</td>
+                    <td class="celda-precio">RD$ 220</td>
+                  </tr>
+                  <tr>
+                    <td class="celda-foto">
+                      <img
+                        class="foto-menu"
+                        src="img/tostada-aguacate.jpg"
+                        alt="Tostada de aguacate sobre pan de masa madre"
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                      />
+                    </td>
+                    <td>Tostada de Aguacate y Masa Madre</td>
+                    <td>
+                      Pan artesanal, aguacate fresco, semillas y aceite de oliva
+                    </td>
+                    <td class="celda-precio">RD$ 195</td>
+                  </tr>
+                  <tr>
+                    <td class="celda-foto">
+                      <img
+                        class="foto-menu"
+                        src="img/cheesecake-frutos-rojos.jpg"
+                        alt="Cheesecake con frutos rojos"
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                      />
+                    </td>
+                    <td>Cheesecake de Frutos Rojos</td>
+                    <td>Tarta de queso horneada con mermelada casera</td>
+                    <td class="celda-precio">RD$ 210</td>
+                  </tr>
+                  <tr>
+                    <td class="celda-foto">
+                      <img
+                        class="foto-menu"
+                        src="img/bagel-queso-crema.jpg"
+                        alt="Bagel tostado con queso crema"
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                      />
+                    </td>
+                    <td>Bagel Tostado con Queso Crema</td>
+                    <td>Semillas de sésamo con queso crema suave</td>
+                    <td class="celda-precio">RD$ 175</td>
+                  </tr>
+                </tbody>
               </tr>
             </tbody>
           </table>
