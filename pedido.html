@@ -1,0 +1,46 @@
+<!-- ==================== PEDIDO (formulario interactivo) ==================== -->
+<section id="pedido" class="pedido">
+  <h2>Haz tu pedido</h2>
+  <p>
+    Elige tus productos, indica la cantidad y completa tus datos. Los precios
+    están en pesos dominicanos (RD$). Esto es una simulación: no se envía ni se
+    cobra ningún pedido real.
+  </p>
+
+  <!-- novalidate: la validación la hacemos nosotros con JavaScript -->
+  <form id="form-pedido" novalidate>
+    <fieldset>
+      <legend>1. Elige tus productos</legend>
+      <!-- script.js dibuja aquí las filas de productos -->
+      <div id="lista-productos"></div>
+      <p class="total-parcial">
+        Total parcial: <strong id="total-parcial">RD$ 0.00</strong>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. Tus datos</legend>
+      <div class="campo">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" />
+      </div>
+      <div class="campo">
+        <label for="contacto">Teléfono o correo electrónico</label>
+        <input type="text" id="contacto" name="contacto" autocomplete="off" />
+      </div>
+    </fieldset>
+
+    <!-- Aquí aparecen los errores o la confirmación -->
+    <div id="mensajes" class="mensajes" role="alert"></div>
+
+    <div class="acciones">
+      <button type="submit" class="boton-pedido">Confirmar pedido</button>
+      <button type="button" id="btn-limpiar" class="boton-secundario">
+        Limpiar
+      </button>
+    </div>
+  </form>
+
+  <!-- Aquí aparece el resumen del pedido -->
+  <div id="resumen" class="resumen" hidden></div>
+</section>
