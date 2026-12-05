@@ -489,3 +489,252 @@ footer .creditos {
   border-top: 1px solid #4a3324;
   padding-top: 15px;
 }
+
+/* ==========================================================
+   6. PEDIDO: formulario interactivo
+   Modulo 6 - Jonard
+   ========================================================== */
+.pedido {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+.pedido h2,
+.pedido > p {
+  text-align: center;
+  color: #2b1704;
+}
+
+.pedido > p {
+  margin-bottom: 24px;
+}
+
+.pedido fieldset {
+  background-color: #ffffff;
+  border: 1px solid #e0d5c9;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 0 0 20px 0;
+}
+
+.pedido legend {
+  padding: 0 8px;
+  font-weight: bold;
+  color: #a26744;
+}
+
+/* --- Filas de productos --- */
+.fila-producto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0d5c9;
+}
+
+.fila-producto:last-child {
+  border-bottom: none;
+}
+
+.fila-producto input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #a26744;
+}
+
+.info-producto {
+  flex: 1 1 240px;
+  cursor: pointer;
+}
+
+.info-producto strong {
+  display: block;
+  color: #2b1704;
+}
+
+.info-producto span {
+  display: block;
+  font-size: 0.92rem;
+  color: #5c3d2e;
+}
+
+.pedido .cantidad {
+  width: 80px;
+  padding: 8px;
+  border: 1px solid #c9b8a5;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.pedido .cantidad:disabled {
+  background-color: #f1ece4;
+  color: #9a8b7c;
+}
+
+.total-parcial {
+  text-align: right;
+  margin: 12px 0 0 0;
+  font-size: 1.1rem;
+  color: #2b1704;
+}
+
+/* --- Campos del cliente --- */
+.campo {
+  margin-bottom: 14px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #2b1704;
+}
+
+.campo input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #c9b8a5;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Campo con error (lo agrega JavaScript) */
+.pedido input.campo-error {
+  border-color: #b3261e;
+  background-color: #fdecea;
+}
+
+/* --- Mensajes --- */
+.mensajes {
+  margin-bottom: 16px;
+}
+
+.mensajes.error,
+.mensajes.ok {
+  padding: 12px 16px;
+  border-radius: 6px;
+}
+
+.mensajes.error {
+  background-color: #fdecea;
+  border-left: 5px solid #b3261e;
+  color: #7a1a14;
+}
+
+.mensajes.ok {
+  background-color: #e8f5e9;
+  border-left: 5px solid #2e7d32;
+  color: #1b4d1f;
+}
+
+.mensajes p {
+  margin: 0 0 6px 0;
+  font-weight: bold;
+}
+
+.mensajes ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* --- Botones --- */
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.boton-pedido,
+.boton-secundario {
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-pedido {
+  background-color: #a26744;
+  color: #ffffff;
+  border: 2px solid #a26744;
+}
+
+.boton-pedido:hover {
+  background-color: #7a4b2e;
+  border-color: #7a4b2e;
+}
+
+.boton-secundario {
+  background-color: transparent;
+  color: #a26744;
+  border: 2px solid #a26744;
+}
+
+.boton-secundario:hover {
+  background-color: #f3ebe0;
+}
+
+/* --- Resumen del pedido --- */
+.resumen {
+  background-color: #ffffff;
+  border: 1px solid #e0d5c9;
+  border-top: 5px solid #a26744;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.resumen h3 {
+  margin: 0 0 8px 0;
+  color: #2b1704;
+}
+
+.resumen .tabla-scroll {
+  overflow-x: auto;
+}
+
+.resumen table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+}
+
+.resumen th,
+.resumen td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e0d5c9;
+  text-align: left;
+}
+
+.resumen th {
+  background-color: #a26744;
+  color: #ffffff;
+}
+
+.resumen .num {
+  text-align: right;
+}
+
+.resumen tfoot th {
+  background-color: #f3ebe0;
+  color: #2b1704;
+}
+
+.resumen .total-final {
+  font-weight: bold;
+  color: #a26744;
+}
+
+.nota-simulacion {
+  font-size: 0.9rem;
+  color: #5c3d2e;
+  margin: 0;
+}
